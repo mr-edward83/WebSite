@@ -2,7 +2,7 @@
   "photos": [
     {
       "category": "landscape",
-      "file": "images/landscape/photo1.jpg",
+      "file": "images/landscape/photo1.jpeg",
       "title": "Landscape Photograph 1",
       "description": "Add a description of the scene here.",
       "location": "",
@@ -10,7 +10,7 @@
     },
     {
       "category": "astrophotography",
-      "file": "images/astrophotography/photo1.jpg",
+      "file": "images/astrophotography/photo10.jpg",
       "title": "Night Sky Photograph 1",
       "description": "Add the astronomical subject and equipment here.",
       "location": "",
