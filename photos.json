@@ -9,11 +9,59 @@
       "purchaseUrl": ""
     },
     {
+      "category": "landscape",
+      "file": "images/landscape/photo11.jpg",
+      "title": "Nature's Fireworks",
+      "description": "A spectacular lily displays an explosion of deep burgundy and golden-yellow petals. Its intricate patterns and vibrant colors create a striking natural composition, showcasing the remarkable beauty found in even a single flower.",
+      "location": "",
+      "purchaseUrl": ""
+    },
+    {
+      "category": "landscape",
+      "file": "images/landscape/photo13.jpg",
+      "title": "The Forgotten Crossing",
+      "description": "A rustic stone bridge arches over a gently flowing woodland stream, surrounded by lush green foliage and moss-covered rocks. The peaceful setting captures the timeless beauty of nature and the quiet charm of a hidden forest passage.",
+      "location": "",
+      "purchaseUrl": ""
+    },
+    {
+      "category": "landscape",
+      "file": "images/landscape/photo2.jpg",
+      "title": "Cascading Serenity",
+      "description": "Water cascades over a weathered stone spillway, creating a shimmering curtain of movement between tranquil green waters and the rushing pool below. Sunlight illuminates the flowing water, revealing the captivating contrast between stillness and motion.",
+      "location": "",
+      "purchaseUrl": ""
+    },
+    {
+      "category": "landscape",
+      "file": "images/landscape/photo5.jpeg",
+      "title": "Winter's First Bloom",
+      "description": "A vibrant yellow daffodil emerges through a blanket of fresh snow, offering a beautiful contrast between winter's cold embrace and the promise of spring. Its delicate petals stand as a symbol of resilience, renewal, and nature's enduring beauty.",
+      "location": "",
+      "purchaseUrl": ""
+    },
+    {
+      "category": "landscape",
+      "file": "images/landscape/photo6.jpg",
+      "title": "Desert of White",
+      "description": "Rolling white sand dunes stretch across a vast desert landscape, framed by rugged mountains beneath a clear blue sky. Sparse desert vegetation adds texture and depth to this peaceful scene, showcasing the remarkable beauty of an otherwise barren environment.",
+      "location": "",
+      "purchaseUrl": ""
+    },
+    {
+      "category": "landscape",
+      "file": "images/landscape/photo8.jpg",
+      "title": "The Road Less Traveled",
+      "description": "A quiet, snow-covered country road disappears into the distance beneath a canopy of winter trees. Fresh snow blankets the surrounding forest, transforming the landscape into a peaceful winter scene filled with stillness, solitude, and natural beauty.",
+      "location": "",
+      "purchaseUrl": ""
+    },
+    {
       "category": "astrophotography",
       "file": "images/astrophotography/photo10.jpg",
       "title": "Northern Lights Over Arkansas",
       "description": "A remarkable display of the Aurora Borealis illuminates the Arkansas night sky with vibrant shades of pink and red above a silhouetted treeline.",
-      "location": "Alma, Arkansas",
+      "location": "Arkansas",
       "purchaseUrl": ""
     }
   ]
