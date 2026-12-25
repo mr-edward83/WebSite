@@ -71,6 +71,14 @@
       "description": "Towering pine trees stretch toward a brilliant blue sky, their branches intertwining high above the forest floor. Viewed from below, the trees create a beautiful natural canopy that captures the strength, height, and quiet majesty of the forest.",
       "location": "Big Flat, Arkansas",
       "purchaseUrl": "https://fineartamerica.com/featured/reaching-for-the-sky-michael-drewry.html"
-    }
+    },
+    {
+      "category": "wildlife",
+      "file": "images/wildlife/GullPhoto.jpg",
+      "title": "Face to Face",
+      "description": "A striking head-on portrait of a pelican perched along the waterfront in Pensacola, Florida. Its distinctive bill, textured feathers, and oversized webbed feet create a captivating wildlife photograph that reveals the remarkable details of this coastal bird.",
+      "location": "Pensacola, Florida",
+      "purchaseUrl": ""
+}
   ]
 }
