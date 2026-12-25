@@ -1,1 +1,0 @@
-Wildlife photographs for PhotographyByDrewry.
