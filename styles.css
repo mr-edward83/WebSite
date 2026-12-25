@@ -37,3 +37,44 @@
         height: 220px;
     }
 }
+/* ==========================================
+   PHOTOGRAPHY GALLERY IMAGE DISPLAY
+   Show complete photographs without cropping
+   ========================================== */
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #111;
+    display: block;
+}
+
+/* Maintain responsive gallery layout */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 300px;
+    }
+}
