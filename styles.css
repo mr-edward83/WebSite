@@ -41,8 +41,9 @@ footer {
 }
 
 header img {
-    height: 104px;
+    height: 150px;
     max-width: 90%;
+    width: auto;
     object-fit: contain;
 }
 
