@@ -40,10 +40,13 @@ footer {
     border-bottom: 1px solid #292929;
 }
 
+/* Website header logo */
 header img {
-    height: 190px;
+    display: block;
+    width: 280px;
+    height: auto;
     max-width: 90%;
-    width: auto;
+    margin: 0 auto 15px;
     object-fit: contain;
 }
 
